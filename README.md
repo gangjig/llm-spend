@@ -87,7 +87,7 @@ pip install -e ".[test]"
 python -m pytest        # 11 tests, fully offline
 ```
 
-Requires Python ≥ 3.10 and `llm` itself. Zero additional runtime
+Requires Python ≥ 3.11 and `llm` itself. Zero additional runtime
 dependencies.
 
 ## Build your own
